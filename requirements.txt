@@ -1,0 +1,2 @@
+# v0.1 — compound.py uses stdlib only. No dependencies yet.
+# Future tools may add numpy, pandas, matplotlib — pin them here when added.
